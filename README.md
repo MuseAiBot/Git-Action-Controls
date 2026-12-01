@@ -1,3 +1,5 @@
+![MuseAiBot header](docs/header.png)
+
 # GitHub Actions Control Suite
 
 This folder is a six-page, file://-compatible static site for the three-project
