@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use Git-Action-Controls, please cite it as below."
+type: software
+title: Git-Action-Controls
+version: 0.1.0
+date-released: 2026-12-10
+abstract: "GitHub Actions Control Suite This archive contains three independent repositories reconstructed from the supplied specification. Each has a distinct scope and can be copied into its own Git repository without depending on the others."
+authors:
+  - name: MuseAiBot
+    affiliation: Muse AI
+repository-code: "https://github.com/MuseAiBot/Git-Action-Controls"
+url: "https://museaibot.github.io/Git-Action-Controls/"
+license: MIT
+keywords:
+  - automation
+  - ci-cd
+  - github-actions
+  - templates
+  - museai
+  - museaiagent
+  - museaiagentic
+  - museaiagents
