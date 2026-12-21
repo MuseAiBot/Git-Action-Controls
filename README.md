@@ -2,7 +2,7 @@
 
 # Git-Action-Controls
 
-![Git-Action-Controls](assets/hero.svg)
+
 > GitHub Actions Control Suite This archive contains three independent repositories reconstructed from the supplied specification. Each has a distinct scope and can be copied into its own Git repository without depending on the others.
 ![Muse AI](https://img.shields.io/badge/Muse%20AI-7c5cfc?style=for-the-badge)
 ![museai](https://img.shields.io/badge/museai-7c5cfc?style=flat-square)
